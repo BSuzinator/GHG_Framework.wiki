@@ -1,4 +1,4 @@
-### # The ghg_config.txt file dictates how many of the functions in the framework operate.
+### The ghg_config.txt file dictates how many of the functions in the framework operate.
 
 ![](http://ghg.suznetworks.com/images/ghgConfigImage.png)
 
