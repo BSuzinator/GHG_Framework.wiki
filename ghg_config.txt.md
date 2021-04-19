@@ -16,11 +16,11 @@ The lower the number, the closer you have to be to the marker.
 `dsmFiles` is the count of how many files are in a download. The more files, the longer a download will take.
 Leave blank to stop the script.
 
-#Road Check
+# Road Check
 `roadCheck` is set to "true" or "false", defaulting to false if there is an error.
 It checks if there are roads within ~50m of the player's vehicle, and if none are found, damages the tires incrementally. 
 
-#Player Factions
+# Player Factions
 Each side of players is defined independently.
 As of writing, we offer usArmy, usArmySF, usMC, russian, or serbian loadouts.
 
