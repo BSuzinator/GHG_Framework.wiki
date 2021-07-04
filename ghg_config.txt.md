@@ -4,7 +4,7 @@ The ghg_config.txt file dictates how many of the functions in the framework oper
 
 # Deploy
 `deployType` dictates how the vehicles will be deployed.
-Accepted types include `LALO`, `HALO`, `SURFACE`, or `none`.
+Accepted types include `iLALO`, `iHALO`, `LALO`, `HALO`, `SURFACE`, or `none`.
 `iLALO` and `iHALO` will teleport groups of players to the selected position, with LALO being 300m in the air, and HALO being 1000m in the air, spawning a parachute when they get close to the ground.
 `HALO` and `LALO` teleports the vehicles of the players instead.
 `SURFACE` will teleport players to the selected position at surface level, with no parachute.
