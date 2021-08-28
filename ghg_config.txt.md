@@ -1,6 +1,6 @@
 The ghg_config.txt file dictates how many of the functions in the framework operate.
 
-![](https://ghg.suznetworks.com/images/ghgConfigImage.png)
+![](https://ghg.suznetworks.com/images/wiki/ghgConfigImage.png)
 
 # Deploy
 `deployType` dictates how the vehicles will be deployed.
