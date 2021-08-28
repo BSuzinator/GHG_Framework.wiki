@@ -1,6 +1,6 @@
 The ghg_mission.txt file dictates the titling and descriptions of missions.
 
-![](https://ghg.suznetworks.com/images/ghgMissionImage.png)
+![](https://ghg.suznetworks.com/images/wiki/ghgMissionImage.png)
 
 # Author
 `author` is the username of the mission creator.
