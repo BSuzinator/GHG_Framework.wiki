@@ -1,3 +1,3 @@
 # Zeus Interface
 
-![](https://ghg.suznetworks.com/images/wiki/ghgZeusImage.png)
+![](https://ghg.suznetworks.com/images/wiki/ghgZeusModulesImage.jpg)
