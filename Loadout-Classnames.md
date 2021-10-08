@@ -29,7 +29,7 @@ All units must be from the following VANILLA FACTIONS:
 | Team Leader | Team Lead | soldier_tl_f |
 | UAV Operator | Forward Asset Controller | soldier_uav_f |
 
-Sorted By GHG Framework Descriptions
+###Sorted By GHG Framework Descriptions
 | In Game Name | Description | gearUp Name |
 | ------------- | ------------- | ------------- |
 | Asst. Autorifleman | Assistant Autorifleman | soldier_aar_f |
